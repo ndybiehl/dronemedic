@@ -1,0 +1,36 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="DroneMedic mark">
+  <defs>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <radialGradient id="bg" cx="50%" cy="40%" r="80%">
+      <stop offset="0" stop-color="#0E1622"/>
+      <stop offset="1" stop-color="#04060A"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="16" y="16" width="480" height="480" rx="104" fill="url(#bg)" stroke="#FF4326" stroke-width="2" opacity="0.9"/>
+
+  <!-- quad arms -->
+  <g stroke="#22E3F0" stroke-width="24" stroke-linecap="round" fill="none" filter="url(#glow)">
+    <line x1="256" y1="256" x2="150" y2="150"/>
+    <line x1="256" y1="256" x2="362" y2="150"/>
+    <line x1="256" y1="256" x2="150" y2="362"/>
+    <line x1="256" y1="256" x2="362" y2="362"/>
+  </g>
+
+  <!-- propellers -->
+  <g fill="#22E3F0" filter="url(#glow)">
+    <ellipse cx="150" cy="150" rx="54" ry="14"/><ellipse cx="150" cy="150" rx="14" ry="54"/>
+    <ellipse cx="362" cy="150" rx="54" ry="14"/><ellipse cx="362" cy="150" rx="14" ry="54"/>
+    <ellipse cx="150" cy="362" rx="54" ry="14"/><ellipse cx="150" cy="362" rx="14" ry="54"/>
+    <ellipse cx="362" cy="362" rx="54" ry="14"/><ellipse cx="362" cy="362" rx="14" ry="54"/>
+  </g>
+
+  <!-- red medical cross (body) -->
+  <g fill="#FF4326" filter="url(#glow)">
+    <rect x="188" y="234" width="136" height="44" rx="10"/>
+    <rect x="234" y="188" width="44" height="136" rx="10"/>
+  </g>
+</svg>

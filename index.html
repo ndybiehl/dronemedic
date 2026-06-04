@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DroneMedic — Mail-In DJI Drone Repair | Fast, Flat-Rate, Warrantied</title>
+<meta name="description" content="DroneMedic fixes DJI drones by mail. Fast 48-hour diagnosis, flat-rate pricing, 90-day warranty. Ship your crashed or broken DJI drone in from anywhere in the U.S. Based in Avon, CO.">
+<meta property="og:title" content="DroneMedic — Mail-In DJI Drone Repair">
+<meta property="og:description" content="Crashed your DJI? Don't replace it — repair it. Fast diagnosis, flat-rate pricing, 90-day warranty.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="dronemedic-mark.svg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='100' fill='%23080C14'/%3E%3Cg stroke='%2333E8F4' stroke-width='24' stroke-linecap='round'%3E%3Cline x1='256' y1='256' x2='150' y2='150'/%3E%3Cline x1='256' y1='256' x2='362' y2='150'/%3E%3Cline x1='256' y1='256' x2='150' y2='362'/%3E%3Cline x1='256' y1='256' x2='362' y2='362'/%3E%3C/g%3E%3Cg fill='%2333E8F4'%3E%3Cellipse cx='150' cy='150' rx='52' ry='14'/%3E%3Cellipse cx='150' cy='150' rx='14' ry='52'/%3E%3Cellipse cx='362' cy='150' rx='52' ry='14'/%3E%3Cellipse cx='362' cy='150' rx='14' ry='52'/%3E%3Cellipse cx='150' cy='362' rx='52' ry='14'/%3E%3Cellipse cx='150' cy='362' rx='14' ry='52'/%3E%3Cellipse cx='362' cy='362' rx='52' ry='14'/%3E%3Cellipse cx='362' cy='362' rx='14' ry='52'/%3E%3C/g%3E%3Cg fill='%23FF4326'%3E%3Crect x='190' y='236' width='132' height='40' rx='9'/%3E%3Crect x='236' y='190' width='40' height='132' rx='9'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>(function(){try{var t=localStorage.getItem('dm-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<style>
+  /* ---------- LIGHT (default) ---------- */
+  :root, [data-theme="light"]{
+    --bg:#F4F7FB; --surface:#FFFFFF; --border:#E2E8F1;
+    --text:#16293C; --muted:#566678;
+    --head:#0B1B2D; --red:#E23A1E; --red-ink:#BE2F15; --cyan:#0B7C92; --cyan-ink:#0A6577;
+    --hero1:#FFFFFF; --hero2:#EEF3F9;
+    --grid:rgba(11,124,146,.045); --glow:none; --glow-c:none;
+    --shadow:0 10px 30px rgba(16,41,64,.08); --shadow-sm:0 4px 14px rgba(16,41,64,.07);
+    --maxw:1160px;
+  }
+  /* ---------- DARK (Tron / Ares) ---------- */
+  [data-theme="dark"]{
+    --bg:#05070A; --surface:rgba(11,18,30,.72); --border:rgba(255,84,54,.30);
+    --text:#E7EFF7; --muted:#9DB0C2; --head:#FFFFFF; --red:#FF5436; --red-ink:#FF6A4D; --cyan:#33E8F4; --cyan-ink:#33E8F4;
+    --hero1:#080C14; --hero2:#05070A;
+    --grid:rgba(34,227,240,.05); --glow:0 0 22px rgba(255,84,54,.45); --glow-c:0 0 14px rgba(51,232,244,.5);
+    --shadow:0 0 26px rgba(34,227,240,.14); --shadow-sm:0 0 16px rgba(255,84,54,.18);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Rajdhani',system-ui,sans-serif;color:var(--text);background:var(--bg);line-height:1.7;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:hidden;position:relative;transition:background .25s,color .25s}
+  body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+    background:
+      radial-gradient(circle at 50% -5%, rgba(226,58,30,.10), transparent 42%),
+      radial-gradient(circle at 85% 95%, rgba(11,124,146,.08), transparent 40%),
+      linear-gradient(var(--grid) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+    background-size:auto,auto,48px 48px,48px 48px;}
+  [data-theme="dark"] body::before{background:
+      radial-gradient(circle at 50% 0%, rgba(255,84,54,.16), transparent 45%),
+      radial-gradient(circle at 82% 92%, rgba(34,227,240,.10), transparent 42%),
+      linear-gradient(var(--grid) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+    background-size:auto,auto,46px 46px,46px 46px;}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px;position:relative;z-index:1}
+  h1,h2,h3{font-family:'Orbitron',sans-serif;line-height:1.14;letter-spacing:.5px;text-transform:uppercase;color:var(--head)}
+  h2{font-size:clamp(1.5rem,3.3vw,2.2rem);font-weight:800;text-shadow:var(--glow)}
+  section{padding:74px 0;position:relative;z-index:1}
+  .eyebrow{font-family:'Orbitron',sans-serif;color:var(--cyan);font-weight:700;letter-spacing:.28em;text-transform:uppercase;font-size:.72rem;text-shadow:var(--glow-c)}
+  p{font-size:1.05rem}
+  .clip{clip-path:polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 14px 100%, 0 calc(100% - 14px))}
+
+  .btn{font-family:'Orbitron',sans-serif;display:inline-block;font-weight:700;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;padding:15px 26px;cursor:pointer;transition:.18s;border:1.5px solid var(--red);background:var(--red);color:#fff;box-shadow:var(--shadow-sm)}
+  .btn:hover{background:var(--red-ink);border-color:var(--red-ink);transform:translateY(-2px)}
+  .btn-cyan{background:transparent;border-color:var(--cyan);color:var(--cyan)}
+  .btn-cyan:hover{background:var(--cyan);border-color:var(--cyan);color:#fff;transform:translateY(-2px)}
+  [data-theme="dark"] .btn{background:rgba(255,84,54,.14);color:#fff;box-shadow:0 0 18px rgba(255,84,54,.3),inset 0 0 16px rgba(255,84,54,.08)}
+  [data-theme="dark"] .btn:hover{background:rgba(255,84,54,.3);box-shadow:0 0 28px rgba(255,84,54,.6)}
+  [data-theme="dark"] .btn-cyan{background:rgba(34,227,240,.10);color:var(--cyan);box-shadow:0 0 16px rgba(34,227,240,.22)}
+  [data-theme="dark"] .btn-cyan:hover{background:rgba(34,227,240,.26);color:#fff;box-shadow:0 0 26px rgba(34,227,240,.5)}
+
+  /* NAV */
+  header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+  .nav{display:flex;align-items:center;gap:16px;padding:12px 22px;max-width:var(--maxw);margin:0 auto}
+  .brand{display:flex;align-items:center;gap:11px;font-family:'Orbitron',sans-serif;font-weight:800;font-size:1.12rem;letter-spacing:2px;color:var(--head);margin-right:auto}
+  .logo-mark{width:40px;height:40px}
+  [data-theme="dark"] .logo-mark{filter:drop-shadow(0 0 5px rgba(255,84,54,.7))}
+  .logo-mark .arm,.hero-mark .arm{stroke:var(--cyan)}
+  .logo-mark .body,.hero-mark .body{fill:var(--cyan)}
+  .logo-mark .cx,.hero-mark .cx{fill:var(--red)}
+  .brand .m{color:var(--red)}
+  [data-theme="dark"] .brand .m{text-shadow:0 0 12px rgba(255,84,54,.6)}
+  .nav-links{display:flex;gap:24px;align-items:center}
+  .nav-links a{color:var(--text);font-weight:700;font-family:'Orbitron',sans-serif;font-size:.73rem;letter-spacing:.05em;text-transform:uppercase}
+  .nav-links a:hover{color:var(--cyan)}
+  .nav .btn{padding:10px 18px}
+  .theme-toggle{width:40px;height:40px;border:1.5px solid var(--border);background:var(--surface);color:var(--text);cursor:pointer;font-size:1.1rem;display:flex;align-items:center;justify-content:center;border-radius:8px;transition:.18s}
+  .theme-toggle:hover{border-color:var(--cyan);color:var(--cyan)}
+  [data-theme="light"] .ti-sun{display:none}
+  [data-theme="dark"] .ti-moon{display:none}
+  .menu-toggle{display:none;background:none;border:none;font-size:1.6rem;color:var(--red);cursor:pointer}
+
+  /* HERO */
+  .hero{background:linear-gradient(160deg,var(--hero1),var(--hero2))}
+  .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding-top:62px;padding-bottom:62px}
+  .hero h1{font-size:clamp(2rem,4.6vw,3.3rem);font-weight:900;color:var(--head);margin-bottom:20px;text-shadow:var(--glow)}
+  .hero h1 .hl{color:var(--red)}
+  [data-theme="dark"] .hero h1 .hl{text-shadow:0 0 26px rgba(255,84,54,.7)}
+  .hero p.sub{font-size:1.2rem;color:var(--muted);margin-bottom:28px;max-width:560px}
+  .hero .cta-row{display:flex;gap:14px;flex-wrap:wrap}
+  .hero .ban{margin-top:24px;display:inline-block;max-width:540px;line-height:1.45;text-wrap:balance;background:color-mix(in srgb,var(--cyan) 9%,transparent);border:1px solid color-mix(in srgb,var(--cyan) 35%,transparent);padding:11px 17px;font-size:.96rem;color:var(--cyan-ink);font-weight:600}
+  .hero-art{display:flex;justify-content:center;align-items:center}
+  .hero-mark{width:min(360px,80%);height:auto}
+  [data-theme="dark"] .hero-mark{filter:drop-shadow(0 0 22px rgba(255,84,54,.5))}
+
+  /* TRUST */
+  .trust{padding:32px 0;border-block:1px solid var(--border)}
+  .trust .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;text-align:center}
+  .trust .big{font-family:'Orbitron',sans-serif;font-size:1.9rem;font-weight:800;color:var(--cyan);text-shadow:var(--glow-c)}
+  .trust p{color:var(--muted);font-size:.98rem}
+
+  .sec-head{text-align:center;max-width:710px;margin:0 auto 14px}
+  .sec-head p{color:var(--muted);margin-top:12px}
+
+  .panel{background:var(--surface);border:1px solid var(--border);box-shadow:var(--shadow-sm)}
+  .panel:hover{border-color:var(--cyan)}
+  [data-theme="dark"] .panel{box-shadow:inset 0 0 30px rgba(255,84,54,.05)}
+  [data-theme="dark"] .panel:hover{box-shadow:0 0 24px rgba(34,227,240,.14),inset 0 0 30px rgba(34,227,240,.05)}
+
+  .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:42px}
+  .step{padding:26px 22px}
+  .step .num{font-family:'Orbitron',sans-serif;width:42px;height:42px;border:1.5px solid var(--cyan);color:var(--cyan);font-weight:800;display:flex;align-items:center;justify-content:center;margin-bottom:15px;background:color-mix(in srgb,var(--cyan) 8%,transparent)}
+  [data-theme="dark"] .step .num{box-shadow:0 0 14px rgba(34,227,240,.3)}
+  .step h3{font-size:.95rem;margin-bottom:8px;letter-spacing:.05em}
+  .step p{color:var(--muted);font-size:.97rem}
+
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:42px}
+  .card{padding:26px}
+  .card .ic{font-size:1.6rem;margin-bottom:12px}
+  [data-theme="dark"] .card .ic{filter:drop-shadow(0 0 8px rgba(255,84,54,.5))}
+  .card h3{font-size:1rem;margin-bottom:8px;letter-spacing:.04em}
+  .card p{color:var(--muted);font-size:.97rem}
+  .card .price{display:inline-block;margin-top:13px;font-family:'Orbitron',sans-serif;font-weight:700;color:var(--cyan);font-size:.9rem;text-shadow:var(--glow-c)}
+
+  .ptable{width:100%;border-collapse:collapse;margin-top:36px;font-size:.96rem;border:1px solid var(--border)}
+  .ptable th,.ptable td{padding:13px 16px;text-align:left;border-bottom:1px solid var(--border)}
+  .ptable thead{background:color-mix(in srgb,var(--red) 12%,transparent)}
+  .ptable thead th{font-family:'Orbitron',sans-serif;color:var(--head);font-size:.72rem;letter-spacing:.07em;text-transform:uppercase}
+  .ptable tbody tr:hover{background:color-mix(in srgb,var(--cyan) 7%,transparent)}
+  .ptable td:not(:first-child){text-align:center;font-family:'Orbitron',sans-serif;font-weight:700;color:var(--cyan)}
+  .ptable td:first-child{color:var(--text);font-weight:600}
+  .note{color:var(--muted);font-size:.9rem;margin-top:16px;text-align:center}
+
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:38px}
+  .col{padding:26px}
+  .col h3{font-family:'Orbitron',sans-serif;margin-bottom:14px;font-size:1rem;letter-spacing:.04em}
+  .col.us h3{color:var(--red)}
+  [data-theme="dark"] .col.us h3{text-shadow:0 0 12px rgba(255,84,54,.5)}
+  .col.them h3{color:var(--muted)}
+  .col ul{list-style:none}
+  .col li{padding-left:26px;position:relative;margin-bottom:10px;color:var(--text);font-size:.99rem}
+  .col.us li:before{content:"▸";position:absolute;left:0;color:var(--cyan)}
+  .col.them li{color:var(--muted)}
+  .col.them li:before{content:"×";position:absolute;left:0;color:var(--muted);opacity:.6}
+
+  .b2b .panelbig{padding:42px;display:grid;grid-template-columns:1.2fr .8fr;gap:34px;align-items:center}
+  .b2b p{color:var(--muted);margin-top:12px}
+  .b2b ul{margin-top:16px;list-style:none}
+  .b2b li{padding-left:26px;position:relative;margin-bottom:10px;color:var(--text)}
+  .b2b li:before{content:"▸";position:absolute;left:0;color:var(--red)}
+
+  details{border:1px solid var(--border);margin-bottom:12px;background:var(--surface)}
+  summary{padding:17px 22px;font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;color:var(--head);font-family:'Orbitron',sans-serif;font-size:.82rem;letter-spacing:.02em}
+  summary::-webkit-details-marker{display:none}
+  summary:after{content:"+";font-size:1.4rem;color:var(--cyan)}
+  details[open] summary:after{content:"−"}
+  details[open] summary{color:var(--cyan)}
+  details .ans{padding:0 22px 18px;color:var(--muted)}
+
+  .form-card{padding:36px;max-width:780px;margin:36px auto 0}
+  .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .field{display:flex;flex-direction:column;gap:6px}
+  .field.full{grid-column:1/-1}
+  label{font-weight:700;font-size:.74rem;color:var(--cyan);letter-spacing:.06em;text-transform:uppercase;font-family:'Orbitron',sans-serif}
+  input,select,textarea{padding:12px 14px;border:1px solid var(--border);background:var(--bg);color:var(--text);font:inherit;font-size:1rem;font-family:'Rajdhani',sans-serif}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--cyan);box-shadow:0 0 0 3px color-mix(in srgb,var(--cyan) 18%,transparent)}
+  select option{background:var(--surface);color:var(--text)}
+  textarea{resize:vertical;min-height:92px}
+  .form-note{font-size:.88rem;color:var(--muted);margin-top:8px}
+  .ok-msg{display:none;border:1px solid var(--cyan);color:var(--cyan-ink);padding:14px 18px;margin-top:18px;font-weight:600;background:color-mix(in srgb,var(--cyan) 8%,transparent)}
+
+  footer{border-top:1px solid var(--border);padding:46px 0 28px;position:relative;z-index:1}
+  footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}
+  footer .brand{margin-bottom:12px}
+  footer h4{font-family:'Orbitron',sans-serif;color:var(--cyan);margin-bottom:12px;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase}
+  footer a{color:var(--muted);display:block;margin-bottom:8px;font-size:.97rem}
+  footer a:hover{color:var(--cyan)}
+  .foot-bottom{border-top:1px solid var(--border);margin-top:34px;padding-top:18px;font-size:.86rem;color:var(--muted);text-align:center;letter-spacing:.03em}
+
+  @media(max-width:900px){
+    .hero .wrap,.b2b .panelbig{grid-template-columns:1fr;text-align:center}
+    .hero p.sub{margin:0 auto 28px}.hero .cta-row{justify-content:center}.hero-art{order:-1}
+    .grid4{grid-template-columns:repeat(2,1fr)}.cards,.trust .grid,.grid3{grid-template-columns:1fr 1fr}
+    footer .cols{grid-template-columns:1fr 1fr}
+  }
+  @media(max-width:640px){
+    .nav-links{display:none;position:absolute;top:64px;left:0;right:0;background:var(--surface);flex-direction:column;padding:16px 22px;gap:14px;border-bottom:1px solid var(--border)}
+    .nav-links.open{display:flex}.menu-toggle{display:block}
+    .cards,.trust .grid,.grid3,.grid4,.form-grid,footer .cols{grid-template-columns:1fr}
+    .ptable{display:block;overflow-x:auto;white-space:nowrap}section{padding:52px 0}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav">
+    <a href="#top" class="brand" aria-label="DroneMedic home">
+      <svg class="logo-mark" viewBox="0 0 512 512" aria-hidden="true"><g class="arm" fill="none" stroke-width="22" stroke-linecap="round"><line x1="256" y1="256" x2="150" y2="150"/><line x1="256" y1="256" x2="362" y2="150"/><line x1="256" y1="256" x2="150" y2="362"/><line x1="256" y1="256" x2="362" y2="362"/></g><g class="body"><ellipse cx="150" cy="150" rx="50" ry="13"/><ellipse cx="150" cy="150" rx="13" ry="50"/><ellipse cx="362" cy="150" rx="50" ry="13"/><ellipse cx="362" cy="150" rx="13" ry="50"/><ellipse cx="150" cy="362" rx="50" ry="13"/><ellipse cx="150" cy="362" rx="13" ry="50"/><ellipse cx="362" cy="362" rx="50" ry="13"/><ellipse cx="362" cy="362" rx="13" ry="50"/></g><g class="cx"><rect x="190" y="236" width="132" height="40" rx="9"/><rect x="236" y="190" width="40" height="132" rx="9"/></g></svg>
+      <span>DRONE<span class="m">MEDIC</span></span>
+    </a>
+    <nav class="nav-links" id="navlinks">
+      <a href="#how">How it works</a>
+      <a href="#services">Services</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#why">Why us</a>
+      <a href="#faq">FAQ</a>
+      <a href="#start" class="btn">Start a repair</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle light or dark theme" onclick="toggleTheme()"><span class="ti-moon">☾</span><span class="ti-sun">☀</span></button>
+    <button class="menu-toggle" aria-label="Menu" onclick="document.getElementById('navlinks').classList.toggle('open')">☰</button>
+  </div>
+</header>
+
+<a id="top"></a>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Crashed your DJI? <span class="hl">Don't replace it — repair it.</span></h1>
+      <p class="sub">Mail-in DJI drone repair from a real technician. Fast 48-hour diagnosis, flat-rate pricing, and a 90-day warranty. Ship it in from anywhere in the U.S.</p>
+      <div class="cta-row">
+        <a href="#start" class="btn">Start a repair →</a>
+        <a href="#pricing" class="btn btn-cyan">See pricing</a>
+      </div>
+      <div class="ban">▸ New drones banned since Dec 2025 — repairing beats replacing.</div>
+    </div>
+    <div class="hero-art">
+      <svg class="hero-mark" viewBox="0 0 512 512" aria-label="DroneMedic"><defs><filter id="hglow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><g class="arm" fill="none" stroke-width="26" stroke-linecap="round" filter="url(#hglow)"><line x1="256" y1="256" x2="146" y2="146"/><line x1="256" y1="256" x2="366" y2="146"/><line x1="256" y1="256" x2="146" y2="366"/><line x1="256" y1="256" x2="366" y2="366"/></g><g class="body" filter="url(#hglow)"><ellipse cx="146" cy="146" rx="58" ry="15"/><ellipse cx="146" cy="146" rx="15" ry="58"/><ellipse cx="366" cy="146" rx="58" ry="15"/><ellipse cx="366" cy="146" rx="15" ry="58"/><ellipse cx="146" cy="366" rx="58" ry="15"/><ellipse cx="146" cy="366" rx="15" ry="58"/><ellipse cx="366" cy="366" rx="58" ry="15"/><ellipse cx="366" cy="366" rx="15" ry="58"/></g><g class="cx" filter="url(#hglow)"><rect x="186" y="232" width="140" height="44" rx="10"/><rect x="232" y="186" width="44" height="140" rx="10"/></g></svg>
+    </div>
+  </div>
+</section>
+
+<section class="trust">
+  <div class="wrap">
+    <div class="grid">
+      <div class="item"><div class="big">48 HRS</div><p>Diagnosis after we receive it — with a flat-rate quote before any work.</p></div>
+      <div class="item"><div class="big">FLAT-RATE</div><p>One quoted price up front. No open-ended labor, no surprises.</p></div>
+      <div class="item"><div class="big">90 DAYS</div><p>Every repair is backed by a 90-day workmanship &amp; parts warranty.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Mail-in protocol</span><h2>How it works</h2><p>From your doorstep to back-in-the-air in four steps. Ship from anywhere in the U.S. — or drop off locally in the Vail Valley.</p></div>
+    <div class="grid4">
+      <div class="step panel clip"><div class="num clip">1</div><h3>Tell us what's wrong</h3><p>Fill the quick intake form with your model and symptoms. We send ship-in instructions and an optional prepaid label.</p></div>
+      <div class="step panel clip"><div class="num clip">2</div><h3>Ship it in</h3><p>Pack it with our 5-step guide and send it to our Avon, CO bench. We text you the moment it arrives.</p></div>
+      <div class="step panel clip"><div class="num clip">3</div><h3>Approve the quote</h3><p>Within 48 hours we diagnose it and text a flat-rate price. We don't touch it until you say go.</p></div>
+      <div class="step panel clip"><div class="num clip">4</div><h3>Fly again</h3><p>We repair, calibrate, and test-fly it, then ship it back with a 90-day warranty.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">DJI specialists</span><h2>What we fix</h2><p>We focus exclusively on DJI — the drones in ~80% of U.S. hands — so we know them cold and turn them around fast.</p></div>
+    <div class="cards">
+      <div class="card panel clip"><div class="ic">🎥</div><h3>Gimbal &amp; ribbon cable</h3><p>Drooping, jittery, tilted, or "Gimbal Overload" after a crash — usually a torn ribbon cable, not a dead gimbal.</p><span class="price">from $99</span></div>
+      <div class="card panel clip"><div class="ic">🔧</div><h3>Arms &amp; motors</h3><p>Cracked arms, dead or grinding motors, ESC errors, wobble — replaced and recalibrated.</p><span class="price">from $119</span></div>
+      <div class="card panel clip"><div class="ic">🛡️</div><h3>Shell &amp; frame</h3><p>Cracked body, bent frame, loose battery bay — rebuilt with antennas and ribbons routed factory-correct.</p><span class="price">from $99</span></div>
+      <div class="card panel clip"><div class="ic">🚁</div><h3>Props, gear &amp; antennas</h3><p>Vibration, chipped props, broken legs, weak signal — fast, high-value tune-ups.</p><span class="price">from $39</span></div>
+      <div class="card panel clip"><div class="ic">🔋</div><h3>Power, boards &amp; water</h3><p>Won't power on or charge, post-crash board faults, water-damage cleaning and recovery.</p><span class="price">from $89</span></div>
+      <div class="card panel clip"><div class="ic">🧭</div><h3>Tune-up &amp; calibration</h3><p>Full gimbal/IMU/compass calibration, firmware, and a pre-season health check.</p><span class="price">from $79</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">No surprises</span><h2>Flat-rate pricing</h2><p>A $59 diagnostic (credited toward any approved repair) gets you a firm flat-rate quote. Prices below include labor; parts shown on your quote.</p></div>
+    <table class="ptable">
+      <thead><tr><th>Repair</th><th>Mini / Neo / Flip</th><th>Air series</th><th>Mavic / Phantom</th><th>Avata / FPV</th></tr></thead>
+      <tbody>
+        <tr><td>Gimbal ribbon / flex cable</td><td>$99</td><td>$129</td><td>$169</td><td>$149</td></tr>
+        <tr><td>Arm + motor replacement</td><td>$119</td><td>$149</td><td>$199</td><td>$179</td></tr>
+        <tr><td>Shell / frame (+ parts)</td><td>$99</td><td>$129</td><td>$169</td><td>$149</td></tr>
+        <tr><td>Propellers (matched set)</td><td>$39</td><td>$45</td><td>$55</td><td>$49</td></tr>
+        <tr><td>Charging port / power board</td><td>$89</td><td>$109</td><td>$139</td><td>$119</td></tr>
+        <tr><td>Water-damage service*</td><td>$129</td><td>$159</td><td>$199</td><td>$179</td></tr>
+        <tr><td>Pre-season tune-up</td><td>$79</td><td>$79</td><td>$89</td><td>$89</td></tr>
+      </tbody>
+    </table>
+    <p class="note">Standard turnaround 3–5 business days · Express 24–48h (+$59) · Return shipping from $16 · Multi-repair discounts up to 25% · *Water-damage is best-effort, no warranty.</p>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">The honest middle</span><h2>Why DroneMedic</h2><p>Between DJI's slow official service and the eBay "send-it-to-a-guy" black box.</p></div>
+    <div class="grid3">
+      <div class="col us panel clip"><h3>DroneMedic</h3><ul><li>Named technician you can call</li><li>Flat-rate quote before any work</li><li>48-hour diagnosis + status texts</li><li>90-day warranty</li><li>Repairs, doesn't push replacement</li></ul></div>
+      <div class="col them panel clip"><h3>DJI official</h3><ul><li>Slow RMA &amp; long silences</li><li>Often quotes a paid "replacement"</li><li>Impersonal, ticket-number service</li><li>You lose your configured unit</li></ul></div>
+      <div class="col them panel clip"><h3>Random eBay repair</h3><ul><li>Anonymous, no accountability</li><li>No warranty, no recourse</li><li>Unknown parts quality</li><li>Zero status updates</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="b2b">
+  <div class="wrap">
+    <div class="panelbig panel clip">
+      <div>
+        <span class="eyebrow">For pros &amp; fleets</span>
+        <h2>Real-estate, resorts, inspection &amp; film crews</h2>
+        <p>Your drone is a revenue tool — downtime costs you listings, shoots, and deadlines. The DroneMedic Business Plan keeps your fleet flying.</p>
+        <ul>
+          <li>Priority front-of-line queue</li>
+          <li>10–20% off flat rates by volume</li>
+          <li>Net-15 invoicing &amp; quarterly fleet tune-ups</li>
+          <li>Local Vail Valley pickup &amp; drop-off</li>
+        </ul>
+      </div>
+      <div style="text-align:center"><a href="#start" class="btn">Set up a business account</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap" style="max-width:840px">
+    <div class="sec-head"><span class="eyebrow">Good to know</span><h2>FAQ</h2></div>
+    <details><summary>How does mail-in repair work?</summary><div class="ans">Fill the intake form, ship your drone to our Avon, CO bench (we can send a prepaid label), and we'll diagnose it within 48 hours and text a flat-rate quote. On approval we repair, calibrate, test-fly, and ship it back — usually within 3–5 business days.</div></details>
+    <details><summary>What does it cost?</summary><div class="ans">A $59 diagnostic gives you a firm flat-rate quote and is credited 100% toward any approved repair. Most repairs run $90–$350 depending on model and damage. You approve the price before we do any work.</div></details>
+    <details><summary>Which drones do you fix?</summary><div class="ans">We specialize in DJI consumer drones — Mini, Neo, Flip, Air, Mavic, Avata/FPV, and Phantom. Focusing on DJI means faster, more reliable repairs. Enterprise models (Inspire/Matrice) are quote-only.</div></details>
+    <details><summary>Is there a warranty?</summary><div class="ans">Yes — 90 days on the specific repair performed and the parts installed. It covers workmanship and part failure; new crashes, water, and unrelated faults aren't covered. Water-damage recovery is best-effort with no warranty.</div></details>
+    <details><summary>What if it can't be fixed, or I decline the quote?</summary><div class="ans">You pay only the $59 diagnostic plus return shipping, and we send it back as received. If it's unrepairable we'll also offer free recycling or a parts-harvest credit.</div></details>
+    <details><summary>Do you offer local service?</summary><div class="ans">Yes. We're based in Avon, CO and offer local drop-off, pickup, and same-day options for the Vail Valley, plus business accounts for agencies, resorts, and film/inspection crews.</div></details>
+  </div>
+</section>
+
+<section id="start">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Start a repair</span><h2>Tell us what's wrong</h2><p>Two minutes to start. We'll reply with ship-in instructions and a diagnosis within 48 hours of arrival.</p></div>
+    <div class="form-card panel clip">
+      <form id="repairForm" onsubmit="return submitRepair(event)">
+        <div class="form-grid">
+          <div class="field"><label for="name">Your name</label><input id="name" name="name" required></div>
+          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required></div>
+          <div class="field"><label for="phone">Mobile (for text updates)</label><input id="phone" name="phone" type="tel" required></div>
+          <div class="field"><label for="model">DJI model</label>
+            <select id="model" name="model" required>
+              <option value="">Select…</option>
+              <option>Mini 2</option><option>Mini 3 / 3 Pro</option><option>Mini 4 Pro</option>
+              <option>Neo</option><option>Flip</option>
+              <option>Air 2 / 2S</option><option>Air 3 / 3S</option>
+              <option>Mavic 2</option><option>Mavic 3 series</option>
+              <option>Avata / Avata 2</option><option>FPV</option>
+              <option>Phantom 4</option><option>Other / not sure</option>
+            </select>
+          </div>
+          <div class="field full"><label for="issue">What's happening?</label><textarea id="issue" name="issue" placeholder="e.g. Crashed into a tree, gimbal hangs to one side and says Gimbal Overload" required></textarea></div>
+          <div class="field"><label for="history">Crash or water history?</label><input id="history" name="history" placeholder="Crashed / got wet / just stopped working"></div>
+          <div class="field"><label for="turnaround">Turnaround</label>
+            <select id="turnaround" name="turnaround"><option>Standard (3–5 business days)</option><option>Express (24–48h, +$59)</option></select>
+          </div>
+          <div class="field"><label for="label">Need a prepaid shipping label?</label>
+            <select id="label" name="label"><option>Yes, send me a label</option><option>No, I'll ship it myself</option></select>
+          </div>
+          <div class="field"><label for="incl">Including with the drone?</label><input id="incl" name="incl" placeholder="Battery, props, charger, SD card…"></div>
+        </div>
+        <div style="margin-top:22px;text-align:center">
+          <button type="submit" class="btn">Send repair request →</button>
+          <p class="form-note">This opens your email app with the details filled in. Prefer to email directly? Write us at <a href="mailto:hello@dronemedic.co" style="color:var(--cyan)">hello@dronemedic.co</a>.</p>
+        </div>
+        <div class="ok-msg clip" id="okMsg">▸ Your email app should have opened with your request ready to send. If it didn't, email hello@dronemedic.co and we'll take it from there.</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <div class="brand" style="display:flex;align-items:center;gap:11px;font-family:'Orbitron',sans-serif;font-weight:800;font-size:1.08rem;letter-spacing:2px;color:var(--head)">
+          <svg class="logo-mark" viewBox="0 0 512 512" aria-hidden="true"><g class="arm" fill="none" stroke-width="22" stroke-linecap="round"><line x1="256" y1="256" x2="150" y2="150"/><line x1="256" y1="256" x2="362" y2="150"/><line x1="256" y1="256" x2="150" y2="362"/><line x1="256" y1="256" x2="362" y2="362"/></g><g class="body"><ellipse cx="150" cy="150" rx="50" ry="13"/><ellipse cx="150" cy="150" rx="13" ry="50"/><ellipse cx="362" cy="150" rx="50" ry="13"/><ellipse cx="362" cy="150" rx="13" ry="50"/><ellipse cx="150" cy="362" rx="50" ry="13"/><ellipse cx="150" cy="362" rx="13" ry="50"/><ellipse cx="362" cy="362" rx="50" ry="13"/><ellipse cx="362" cy="362" rx="13" ry="50"/></g><g class="cx"><rect x="190" y="236" width="132" height="40" rx="9"/><rect x="236" y="190" width="40" height="132" rx="9"/></g></svg>
+          <span>DRONE<span style="color:var(--red)">MEDIC</span></span>
+        </div>
+        <p style="max-width:320px;color:var(--muted)">Mail-in DJI drone repair. Drone Repair, Done Right. Based in Avon, CO — serving the Vail Valley and the entire U.S.</p>
+      </div>
+      <div><h4>Repairs</h4><a href="#services">Gimbal repair</a><a href="#services">Arm &amp; motor</a><a href="#services">Water damage</a><a href="#pricing">Pricing</a></div>
+      <div><h4>Company</h4><a href="#how">How it works</a><a href="#why">Why us</a><a href="#faq">FAQ</a><a href="#start">Start a repair</a></div>
+    </div>
+    <div class="foot-bottom">© <span id="yr"></span> DRONEMEDIC · AVON, CO · hello@dronemedic.co · FLY SAFE.</div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  function toggleTheme(){
+    var cur = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', cur);
+    try{ localStorage.setItem('dm-theme', cur); }catch(e){}
+  }
+  var BUSINESS_EMAIL = 'hello@dronemedic.co';
+  function submitRepair(e){
+    e.preventDefault();
+    var f = e.target;
+    var get = function(id){ return (f.querySelector('#'+id)||{}).value || ''; };
+    var subject = 'Repair Request — ' + get('model') + ' — ' + get('name');
+    var body =
+      'NEW DRONEMEDIC REPAIR REQUEST%0D%0A--------------------------------%0D%0A'+
+      'Name: ' + encodeURIComponent(get('name')) + '%0D%0A'+
+      'Email: ' + encodeURIComponent(get('email')) + '%0D%0A'+
+      'Mobile: ' + encodeURIComponent(get('phone')) + '%0D%0A'+
+      'Model: ' + encodeURIComponent(get('model')) + '%0D%0A'+
+      'Turnaround: ' + encodeURIComponent(get('turnaround')) + '%0D%0A'+
+      'Prepaid label: ' + encodeURIComponent(get('label')) + '%0D%0A'+
+      'Including: ' + encodeURIComponent(get('incl')) + '%0D%0A'+
+      'Crash/water history: ' + encodeURIComponent(get('history')) + '%0D%0A'+
+      '--------------------------------%0D%0AIssue:%0D%0A' + encodeURIComponent(get('issue')) + '%0D%0A';
+    window.location.href = 'mailto:' + BUSINESS_EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + body;
+    document.getElementById('okMsg').style.display = 'block';
+    return false;
+  }
+</script>
+</body>
+</html>
